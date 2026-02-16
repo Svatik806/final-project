@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="icon" href="./images/favicon.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>FIND BEST EVENTS AROUND THE WORLD</h1>
+    <div class="search-wrapper">
+      <input class="search-input" id="search-input" type="text" placeholder="Search by event" />
+      <select class="country-select" id="country-select">
+        <option value="">Choose country</option>
+      </select>
+      <select class="country-select"  id="category-select">
+        <option value="">All Categories</option>
+        <option value="music">Music</option>
+        <option value="sports">Sports</option>
+        <option value="arts">Arts</option>
+      </select>
+      <select class="size-select" id="size-select">
+        <option value="20" selected>20 per page</option>
+        <option value="50" >50 per page</option>
+        <option value="100" >100 per page</option>
+      </select>
+      <button class="search-btn" id="search-btn">Search</button>
+      <button class="fav-toggle-btn" id="fav-toggle">♥ FAVORITES</button>
+    </div>
+
+    <div id="loader" class="loader">Loading events...</div>
+    <div id="events-container" class="events-grid"></div>
+    <div id="pagination" class="pagination"></div>
+  </div>
+
+  <div class="backdrop" id="backdrop">
+    <div class="modal">
+      <button class="modal-close-btn" id="close-modal">&times;</button>
+      <div class="modal-img-wrapper">
+        <img class="modal-img" id="modal-img" src="" alt="event image">
+      </div>
+      <div class="modal-content">
+        <h2 class="modal-title" id="modal-title">Event Title</h2>
+
+        <div class="modal-info-row">
+          <div class="modal-info-item">📅 <span id="modal-date"></span></div>
+          <div class="modal-info-item">⏰ <span id="modal-time"></span></div>
+          <div class="modal-info-item">📍 <span id="modal-venue"></span></div>
+        </div>
+
+        <div id="modal-prices" class="modal-prices"></div>
+        <p class="modal-desc" id="modal-desc">No description</p>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <a class="modal-action-btn" id="modal-link" href="#" target="_blank">BUY TICKET</a>
+          <button id="modal-map-btn" class="modal-action-btn" style="background: #444444;">SHOW ON MAP</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+
+</html>
